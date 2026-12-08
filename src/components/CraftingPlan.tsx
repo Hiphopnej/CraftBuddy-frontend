@@ -57,7 +57,7 @@ export default function CraftingPlanForItem({
   return (
     <Paper p="sm" withBorder shadow="xs">
       <Stack gap="md">
-        {renderSection('Ingredients', craftingPlan.ingredients)}
+        {renderSection('Gather and Craft in this order with these ingredients', craftingPlan.ingredients)}
 
         {Object.keys(craftingPlan.ingredients).length > 0 &&
           Object.keys(craftingPlan.leftovers).length > 0 && <Divider />}
